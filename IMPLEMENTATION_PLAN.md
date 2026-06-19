@@ -106,6 +106,10 @@ the autopilot/oracle. Stay consultative, stay single-ROM, ship small.
 
 ## 9. Open decisions
 
-- Confirm whether per-trainer AI flags live in PKCalc's data; if not, source
-  them from the `pokeplatinum` decomp.
+- ~~Confirm whether per-trainer AI flags live in PKCalc's data; if not, source
+  them from the `pokeplatinum` decomp.~~ **Resolved (2026-06-19):** PKCalc
+  owns them at `src/js/data/trainer_flags.js` — 485 trainers, 11 flag fields
+  each (Basic, EvaluateAttack, Expert, Setup, Risky, DamagePriority, BatonPass,
+  TagStrategy, CheckHP, Weather, Harassment). Extracted into
+  `src/data/pk-data.mjs` as `trainerFlags`; pass via `{ flags: trainerFlags[<id>] }`.
 - Decide how golden cases get generated/recorded (manual logging vs. scripted).
