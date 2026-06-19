@@ -1,0 +1,118 @@
+fg (Skitty) (F)
+Level: 13
+Mild Nature
+Ability: Cute Charm
+IVs: 23 HP / 6 Atk / 8 Def / 6 SpA / 20 SpD / 17 Spe
+- Present
+- Fake Out
+- Sing
+- Attract
+
+bab (Glameow) (F)
+Level: 13
+Jolly Nature
+Ability: Limber
+IVs: 25 HP / 18 Atk / 1 Def / 30 SpA / 21 SpD / 5 Spe
+- Copycat
+- Charm
+- Aerial Ace
+- Feint Attack
+
+cde (Goldeen) (F)
+Level: 16
+Quiet Nature
+Ability: Swift Swim
+IVs: 11 HP / 13 Atk / 7 Def / 23 SpA / 10 SpD / 30 Spe
+- Psybeam
+- Peck
+- Aqua Jet
+- Mud Shot
+
+firecrackr (Magby) (M)
+Level: 16
+Gentle Nature
+Ability: Flame Body
+IVs: 23 HP / 8 Atk / 14 Def / 27 SpA / 1 SpD / 29 Spe
+- Ember
+- Smog
+- Fire Punch
+- Confuse Ray
+
+bkuvl (Gulpin) (M)
+Level: 14
+Bold Nature
+Ability: Gluttony
+IVs: 29 HP / 25 Atk / 25 Def / 1 SpA / 16 SpD / 5 Spe
+- Acid
+- Mega Drain
+- Toxic
+- Body Slam
+
+fiction (Bibarel) (F)
+Level: 16
+Hasty Nature
+Ability: Simple
+IVs: 14 HP / 7 Atk / 26 Def / 6 SpA / 13 SpD / 11 Spe
+- Quick Attack
+- Bite
+- Water Gun
+- Headbutt
+
+boo (Zubat) (M)
+Level: 15
+Hasty Nature
+Ability: Inner Focus
+IVs: 11 HP / 17 Atk / 18 Def / 29 SpA / 14 SpD / 10 Spe
+- Leech Life
+- Supersonic
+- Wing Attack
+- Poison Sting
+
+good? (Nosepass) (M)
+Level: 15
+Brave Nature
+Ability: Solid Rock
+IVs: 19 HP / 16 Atk / 24 Def / 14 SpA / 3 SpD / 25 Spe
+- Headbutt
+- Rock Slide
+- Seismic Toss
+
+levi (Koffing) (M)
+Level: 16
+Bold Nature
+Ability: Levitate
+IVs: 27 HP / 6 Atk / 25 Def / 17 SpA / 30 SpD / 7 Spe
+- Sludge
+- Toxic
+- Psybeam
+- Smokescreen
+
+fwee (Butterfree) (M)
+Level: 16
+Calm Nature
+Ability: Compound Eyes
+IVs: 19 HP / 17 Def / 10 SpA / 16 SpD / 21 Spe
+- Gust
+- Bug Bite
+- String Shot
+- Poison Powder
+
+yeah! (Geodude) (M)
+Level: 16
+Hasty Nature
+Ability: Rough Skin
+IVs: 17 HP / 28 Atk / 5 Def / 7 SpA / 26 SpD
+- Headbutt
+- Rock Throw
+- Mud Bomb
+- Karate Chop
+
+peel (Spheal) (F)
+Level: 15
+Hardy Nature
+Ability: Ice Body
+IVs: 3 HP / 15 Atk / 6 Def / 10 SpA / 18 SpD / 2 Spe
+- Body Slam
+- Powder Snow
+- Wake-Up Slap
+- Bubble Beam

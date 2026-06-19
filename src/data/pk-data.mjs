@@ -3,9 +3,8 @@
 // Do not edit by hand; re-run the extractor when new mons are added.
 //
 // Stats computed with Gen-4 formula, 0 EVs (PKCalc trainer sets do not encode
-// EVs). For player-team mons (Garchomp, Gengar, Blissey) the set is hand-picked
-// in scripts/extract-pk-data.mjs PLAYER_SETS — the engine doesn't read player
-// moves for AI scoring, but the stat block is real.
+// EVs). For player-team mons the set is hand-picked in PLAYER_SETS; the engine
+// doesn't read player moves for AI scoring, but the stat block is real.
 
 const mon = (o) => ({ status: 'none', boosts: {}, item: null, ...o });
 
@@ -105,10 +104,105 @@ export const blissey = mon({
   ],
 });
 
+export const roarkBonsly = mon({
+  name: "Bonsly",
+  level: 15,
+  types: ["Rock"],
+  ability: "Rock Head",
+  item: "Focus Sash",
+  stats: {"hp":44,"atk":33,"def":41,"spa":10,"spd":23,"spe":12},
+  cur: {"hp":44},
+  moves: [
+    {"name":"Stealth Rock","type":"Rock","power":0,"category":"status","priority":1,"effect":"status"},
+    {"name":"Selfdestruct","type":"Normal","power":200,"category":"phys","priority":0,"effect":"selfdestruct"},
+    {"name":"Brick Break","type":"Fighting","power":75,"category":"phys","priority":0,"effect":"damage"},
+    {"name":"Accelerock","type":"Rock","power":40,"category":"phys","priority":1,"effect":"damage"}
+  ],
+});
+
+export const roarkCorsola = mon({
+  name: "Corsola",
+  level: 14,
+  types: ["Water","Rock"],
+  ability: "Solid Rock",
+  item: "Rindo Berry",
+  stats: {"hp":46,"atk":35,"def":38,"spa":27,"spd":38,"spe":19},
+  cur: {"hp":46},
+  moves: [
+    {"name":"Recover","type":"Normal","power":0,"category":"status","priority":0,"effect":"recovery"},
+    {"name":"Water Pulse","type":"Water","power":60,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"Light Screen","type":"Psychic","power":0,"category":"status","priority":0,"effect":"status"},
+    {"name":"Accelerock","type":"Rock","power":40,"category":"phys","priority":1,"effect":"damage"}
+  ],
+});
+
+export const roarkCranidos = mon({
+  name: "Cranidos",
+  level: 16,
+  types: ["Rock"],
+  ability: "Rock Head",
+  item: "Lum Berry",
+  stats: {"hp":52,"atk":53,"def":25,"spa":11,"spd":22,"spe":28},
+  cur: {"hp":52},
+  moves: [
+    {"name":"Head Smash","type":"Rock","power":150,"category":"phys","priority":0,"effect":"damage"},
+    {"name":"Zen Headbutt","type":"Psychic","power":80,"category":"phys","priority":0,"effect":"damage"},
+    {"name":"Crunch","type":"Dark","power":95,"category":"phys","priority":0,"effect":"damage"},
+    {"name":"Rock Polish","type":"Rock","power":0,"category":"status","priority":0,"effect":"statboost","stat":"spe"}
+  ],
+});
+
+export const roarkGible = mon({
+  name: "Gible",
+  level: 14,
+  types: ["Dragon","Ground"],
+  ability: "Sand Veil",
+  item: "Chesto Berry",
+  stats: {"hp":44,"atk":28,"def":18,"spa":20,"spd":23,"spe":20},
+  cur: {"hp":44},
+  moves: [
+    {"name":"DragonBreath","type":"Dragon","power":70,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"Flamethrower","type":"Fire","power":95,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"Thunder Fang","type":"Electric","power":90,"category":"phys","priority":0,"effect":"damage"},
+    {"name":"Earth Power","type":"Ground","power":90,"category":"spec","priority":0,"effect":"damage"}
+  ],
+});
+
+export const roarkLileep = mon({
+  name: "Lileep",
+  level: 13,
+  types: ["Rock","Grass"],
+  ability: "Solid Rock",
+  item: "Big Root",
+  stats: {"hp":44,"atk":19,"def":28,"spa":24,"spd":27,"spe":15},
+  cur: {"hp":44},
+  moves: [
+    {"name":"Sludge Bomb","type":"Poison","power":95,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"Giga Drain","type":"Grass","power":75,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"AncientPower","type":"Rock","power":80,"category":"spec","priority":0,"effect":"damage"},
+    {"name":"Recover","type":"Normal","power":0,"category":"status","priority":0,"effect":"recovery"}
+  ],
+});
+
+export const roarkShuckle = mon({
+  name: "Shuckle",
+  level: 13,
+  types: ["Bug","Rock"],
+  ability: "Solid Rock",
+  item: "Berry Juice",
+  stats: {"hp":39,"atk":11,"def":68,"spa":11,"spd":61,"spe":11},
+  cur: {"hp":39},
+  moves: [
+    {"name":"Toxic","type":"Poison","power":0,"category":"status","priority":0,"effect":"poison"},
+    {"name":"Accelerock","type":"Rock","power":40,"category":"phys","priority":1,"effect":"damage"},
+    {"name":"Curse","type":"Mystery","power":0,"category":"status","priority":0,"effect":"status"},
+    {"name":"Sand Tomb","type":"Ground","power":90,"category":"phys","priority":0,"effect":"damage"}
+  ],
+});
+
 // Per-trainer AI flag bitmasks lifted from PKCalc TRAINER_AI_FLAGS_PK.
 // Each value is the list of module names the predictor should run for that
 // trainer. Pass via { flags: trainerFlags[<trainer>] } when scoring.
-// PKCalc names map 1:1 to our module ids (lowercased): Basic→basic, etc.
 export const trainerFlags = {
   "Pokémon Trainer Barry #1 [Chimchar]": [
     "basic",
@@ -3237,4 +3331,12 @@ export const trainerFlags = {
     "evalAtt",
     "expert"
   ]
+};
+
+// Per-trainer team manifests. Sim entry point reads this.
+export const trainers = {
+  "Leader Roark": {
+    flags: trainerFlags["Leader Roark"],
+    mons: [roarkBonsly, roarkCorsola, roarkCranidos, roarkGible, roarkLileep, roarkShuckle],
+  },
 };
